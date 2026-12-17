@@ -108,6 +108,26 @@
     "cta": {
       "headline": "Bereit, mit dem Raten bei der Preisgestaltung aufzuhören?",
       "buttonText": "Kostenloses Strategiegespräch buchen"
+    },
+    "pricing": {
+      "heading": "Einfache, transparente Projekte",
+      "subheading": "PriceLayer-Projekte werden in Euro abgerechnet, ohne Retainer und ohne Software-Gebühren.",
+      "audit": {
+        "title": "Monetarisierungs-Audit",
+        "price": "9.500 € Festpreis",
+        "description": "Drei Wochen, um Ihre Umsatzlecks zu finden. Wenn wir weniger als das Doppelte unseres Honorars an zurückholbarem Jahresumsatz finden, zahlen Sie nichts."
+      },
+      "packaging": {
+        "title": "Packaging-Strategie",
+        "price": "Ab 18.000 €",
+        "description": "Bündeln Sie Funktionen zu Paketen, die Ihre Käufer auf einen Blick verstehen."
+      },
+      "architecture": {
+        "title": "Preisarchitektur",
+        "price": "Ab 24.000 €",
+        "description": "Tiers, Feature Gating und Preispunkte, abgesichert durch Untersuchungen zur Zahlungsbereitschaft."
+      },
+      "cta": "Buchen Sie Ihr 30-minütiges Free Diagnostic Call"
     }
   },
   "AboutPage": {
@@ -194,7 +214,7 @@
     "sidebar": {
       "emailTitle": "Schreiben Sie uns",
       "responseTimeTitle": "Antwortzeit",
-      "responseTimeText": "Wir antworten innerhalb eines Geschäftstages, normalerweise schneller.",
+      "responseTimeText": "Wir antworten innerhalb eines Werktages.",
       "expectTitle": "Was Sie erwartet",
       "expectText": "Ein 30-minütiges Einführungsgespräch, um Ihr aktuelles Preismodell, Herausforderungen und Wachstumsziele zu verstehen. Kein Pitch, nur ein Gespräch."
     }
