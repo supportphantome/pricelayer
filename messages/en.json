@@ -40,7 +40,7 @@
       "ctaSecondary": "See Our Approach"
     },
     "stats": {
-      "companiesValue": "220+",
+      "companiesValue": "200+",
       "companiesLabel": "SaaS Companies Advised",
       "revenueValue": "23%",
       "revenueLabel": "Avg Revenue Uplift",
@@ -111,11 +111,11 @@
     },
     "pricing": {
       "heading": "Simple, transparent engagements",
-      "subheading": "Pricelayer engagements are billed in euros, with no retainers and no software fees.",
+      "subheading": "PriceLayer engagements are billed in euros, with no retainers and no software fees.",
       "audit": {
-        "title": "Revenue Review",
-        "price": "€10,500 fixed fee",
-        "description": "Two weeks and you're off to the races, or your money back."
+        "title": "Monetization Audit",
+        "price": "€9,500 fixed fee",
+        "description": "Three weeks to find your revenue leaks, or you pay nothing if we find less than twice our fee in recoverable annual revenue."
       },
       "packaging": {
         "title": "Packaging Strategy",
@@ -127,7 +127,7 @@
         "price": "From €24,000",
         "description": "Tiers, feature gating and price points backed by willingness-to-pay research."
       },
-      "cta": "Book your free 40-minute diagnostic call"
+      "cta": "Book your 30-minute Free Diagnostic Call"
     }
   },
   "AboutPage": {
@@ -214,7 +214,7 @@
     "sidebar": {
       "emailTitle": "Email us",
       "responseTimeTitle": "Response time",
-      "responseTimeText": "We respond within one hour, usually faster.",
+      "responseTimeText": "We respond within one business day.",
       "expectTitle": "What to expect",
       "expectText": "A 30-minute intro call to understand your current pricing model, challenges, and growth goals. No pitch, just a conversation."
     }
