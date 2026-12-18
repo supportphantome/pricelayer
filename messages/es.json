@@ -108,6 +108,26 @@
     "cta": {
       "headline": "¿Listo para dejar de adivinar sobre precios?",
       "buttonText": "Reservar una Llamada Estratégica Gratuita"
+    },
+    "pricing": {
+      "heading": "Colaboraciones sencillas y transparentes",
+      "subheading": "Las colaboraciones con PriceLayer se facturan en euros, sin anticipos ni cuotas de software.",
+      "audit": {
+        "title": "Auditoría de Monetización",
+        "price": "9500 € de tarifa fija",
+        "description": "Entregada en 3 semanas. Si la auditoría detecta menos del doble de su tarifa en ingresos anuales recuperables, no paga nada."
+      },
+      "packaging": {
+        "title": "Estrategia de Empaquetamiento",
+        "price": "Desde 18 000 €",
+        "description": "Agrupe las funcionalidades en planes que sus compradores entiendan de un vistazo."
+      },
+      "architecture": {
+        "title": "Arquitectura de Precios",
+        "price": "Desde 24 000 €",
+        "description": "Niveles de precios, restricción de funcionalidades por plan y puntos de precio respaldados por investigación de disposición a pagar."
+      },
+      "cta": "Reserve su diagnóstico gratuito de 30 minutos"
     }
   },
   "AboutPage": {
