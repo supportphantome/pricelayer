@@ -108,6 +108,26 @@
     "cta": {
       "headline": "Ready to stop guessing on pricing?",
       "buttonText": "Book a Free Strategy Call"
+    },
+    "pricing": {
+      "heading": "Simple, transparent engagements",
+      "subheading": "PriceLayer engagements are billed in euros, with no retainers and no software fees.",
+      "audit": {
+        "title": "Monetization Audit",
+        "price": "€9,500 fixed fee",
+        "description": "Delivered in 3 weeks. If the audit finds less than twice its fee in recoverable annual revenue, you pay nothing."
+      },
+      "packaging": {
+        "title": "Packaging Strategy",
+        "price": "From €18,000",
+        "description": "Bundle features into plans your buyers understand at a glance."
+      },
+      "architecture": {
+        "title": "Pricing Architecture",
+        "price": "From €24,000",
+        "description": "Tiers, feature gating and price points backed by willingness-to-pay research."
+      },
+      "cta": "Book your 30-minute Free Diagnostic Call"
     }
   },
   "AboutPage": {
